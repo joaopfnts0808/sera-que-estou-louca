@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Será que Estou Louca? — João Pedro Fontes</title>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+<!-- Facebook Pixel Code -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js'); fbq('init', '2276925326397793'); fbq('track', 'PageView');</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2276925326397793&ev=PageView&noscript=1"/></noscript>
+<!-- End Facebook Pixel Code -->
 <style>
 :root {
   --white: #ffffff;
@@ -52,36 +56,36 @@ body::after {
 .hc-container {
   max-width: 820px;
   margin: 0 auto;
-  padding: 44px 20px 100px;
+  padding: 28px 20px 110px;
   position: relative;
   z-index: 1;
 }
 
 .hc-hero {
   text-align: center;
-  margin-bottom: 24px;
+  margin-bottom: 16px;
 }
 
 .hc-kicker {
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   font-weight: 600;
-  letter-spacing: 0.28em;
+  letter-spacing: 0.24em;
   text-transform: uppercase;
   color: var(--white);
   opacity: 0.85;
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 
 .hc-main-title {
   font-family: "DM Serif Display", serif;
-  font-size: clamp(2.6rem, 7vw, 4.5rem);
+  font-size: clamp(2.3rem, 7vw, 4.4rem);
   font-weight: 400;
-  line-height: 1.04;
+  line-height: 1.02;
   color: var(--white);
   text-shadow:
     3px 3px 0px var(--pink),
     6px 6px 0px var(--purple);
-  margin-bottom: 16px;
+  margin-bottom: 12px;
 }
 
 .hc-sub-tag {
@@ -90,13 +94,21 @@ body::after {
   color: var(--white);
   border: 1px solid var(--purple);
   box-shadow: 4px 4px 0 var(--pink);
-  padding: 6px 18px;
-  font-size: 0.85rem;
+  padding: 5px 14px;
+  font-size: 0.8rem;
+}
+
+.hc-top-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  flex-wrap: wrap;
 }
 
 .lang-toggle {
   display: flex;
-  margin: 18px auto 0;
   width: fit-content;
   border: 1px solid var(--purple);
   background: var(--purple-dark);
@@ -118,12 +130,25 @@ body::after {
   opacity: 1;
 }
 
+.mobile-menu-toggle {
+  display: none;
+  background: var(--purple-dark);
+  color: var(--white);
+  border: 1px solid var(--purple);
+  box-shadow: 3px 3px 0 var(--pink);
+  font-family: "Poppins", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
 .hc-nav {
   background: var(--purple-dark);
   border: 2px solid var(--purple);
   box-shadow: 5px 5px 0 var(--pink);
   padding: 10px 14px;
-  margin: 26px auto 24px;
+  margin: 18px auto 20px;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -161,7 +186,7 @@ body::after {
   background: var(--purple-dark);
   border: 2px solid var(--purple);
   box-shadow: 8px 8px 0 var(--pink);
-  margin-bottom: 30px;
+  margin-bottom: 28px;
 }
 
 .hc-win-bar {
@@ -202,16 +227,16 @@ body::after {
   font-weight: 400;
   color: var(--white);
   line-height: 1.2;
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 
 .hc-win-content p {
   color: var(--white);
-  opacity: 0.9;
+  opacity: 0.92;
   font-size: 0.94rem;
   font-weight: 300;
-  line-height: 1.75;
-  margin-bottom: 24px;
+  line-height: 1.7;
+  margin-bottom: 20px;
 }
 
 .hc-actions {
@@ -224,13 +249,14 @@ body::after {
   background: var(--pink);
   color: var(--white);
   font-family: "Poppins", sans-serif;
-  font-size: 0.85rem;
+  font-size: 0.86rem;
   font-weight: 600;
   border: 1px solid var(--white);
   box-shadow: 4px 4px 0 var(--purple);
   padding: 12px 24px;
   text-decoration: none;
   display: inline-block;
+  text-align: center;
   cursor: pointer;
   transition: transform 0.15s, box-shadow 0.15s;
 }
@@ -250,12 +276,36 @@ body::after {
   padding: 12px 24px;
   text-decoration: none;
   display: inline-block;
+  text-align: center;
   cursor: pointer;
   transition: transform 0.15s, box-shadow 0.15s;
 }
 .btn-secondary:hover {
   transform: translate(2px, 2px);
   box-shadow: 2px 2px 0 var(--pink);
+}
+
+.btn-outline-pink {
+  background: transparent;
+  color: var(--white);
+  font-family: "Poppins", sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  border: 1px solid var(--pink);
+  padding: 11px 20px;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.btn-outline-pink:hover {
+  background: rgba(240, 54, 184, 0.18);
+}
+
+/* Barra fixa no rodapé para mobile */
+.mobile-sticky-cta {
+  display: none;
 }
 
 /* SEÇÃO DA TRILHA SONORA NA HOME */
@@ -818,14 +868,92 @@ body::after {
 .social-btn:hover { background: var(--pink); }
 
 @media (max-width: 640px) {
-  .hc-win-body { grid-template-columns: 1fr; text-align: center; padding: 24px 18px; }
-  .hc-actions { justify-content: center; }
+  .hc-container { padding: 18px 14px 115px; }
+  .mobile-menu-toggle { display: inline-block; }
+  .hc-nav {
+    display: none;
+    margin: 12px auto 16px;
+    padding: 8px;
+    gap: 6px;
+  }
+  .hc-nav.open {
+    display: flex;
+  }
+  .hc-nav button, .hc-nav a {
+    font-size: 0.72rem;
+    padding: 6px 10px;
+  }
+  .hc-win-body {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 18px 16px 22px;
+    gap: 16px;
+  }
+  .cover-img { max-width: 170px; }
+  .hc-win-content h2 { font-size: 1.45rem; margin-bottom: 8px; }
+  .hc-win-content p { font-size: 0.86rem; line-height: 1.55; margin-bottom: 14px; }
+  .hc-actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .hc-actions .btn-primary,
+  .hc-actions .btn-secondary,
+  .hc-actions .btn-outline-pink {
+    width: 100%;
+    padding: 12px 16px;
+  }
   .author-layout { grid-template-columns: 1fr; }
   .author-photo { max-width: 140px; }
   .rw-main-grid { grid-template-columns: 1fr; }
   .rw-cover-box { width: 100%; height: 160px; }
-  .radio-widget.floating { left: 12px; right: 12px; bottom: 12px; width: auto; }
+  .radio-widget.floating { left: 12px; right: 12px; bottom: 72px; width: auto; }
   .radio-widget.floating .rw-cover-box { display: none; }
+
+  .mobile-sticky-cta.visible {
+    display: flex;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 9998;
+    background: var(--purple-deep);
+    border-top: 2px solid var(--pink);
+    padding: 10px 14px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.45);
+  }
+  .mobile-sticky-info {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+  .mobile-sticky-title {
+    font-family: "DM Serif Display", serif;
+    font-size: 0.95rem;
+    line-height: 1.15;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .mobile-sticky-sub {
+    font-size: 0.66rem;
+    color: var(--pink);
+    font-weight: 600;
+  }
+  .mobile-sticky-btn {
+    background: var(--pink);
+    color: var(--white);
+    border: 1px solid var(--white);
+    font-family: "Poppins", sans-serif;
+    font-size: 0.76rem;
+    font-weight: 600;
+    padding: 9px 14px;
+    text-decoration: none;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
 }
 </style>
 </head>
@@ -835,21 +963,24 @@ body::after {
   <header class="hc-hero">
     <p class="hc-kicker">João Pedro Fontes</p>
     <h1 class="hc-main-title" data-i18n="title">Será que<br>Estou Louca?</h1>
-    <p class="hc-sub-tag" data-i18n="hero_sub">Um romance narrado por um fantasma</p>
+    <p class="hc-sub-tag" data-i18n="hero_sub">Quem narra este livro já morreu.</p>
 
-    <div class="lang-toggle">
-      <button type="button" class="lang-btn active" id="btn-pt" onclick="setLang('pt')">PT</button>
-      <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+    <div class="hc-top-controls">
+      <div class="lang-toggle">
+        <button type="button" class="lang-btn active" id="btn-pt" onclick="setLang('pt')">PT</button>
+        <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+      </div>
+      <button type="button" class="mobile-menu-toggle" id="btnMobileMenu" onclick="toggleMobileNav()" aria-expanded="false">☰ MENU</button>
     </div>
   </header>
 
-  <nav class="hc-nav">
+  <nav class="hc-nav" id="mainNav">
     <button type="button" class="active" onclick="showTab('inicio', this)" data-i18n="nav_home">Início</button>
     <button type="button" onclick="showTab('sinopse', this)" data-i18n="nav_synopsis">Sinopse</button>
     <button type="button" onclick="showTab('autor', this)" data-i18n="nav_author">Sobre o autor</button>
     <button type="button" onclick="showTab('porque', this)" data-i18n="nav_why">Por que ouvir?</button>
     <button type="button" onclick="showTab('trilha', this)" data-i18n="nav_listen">Faixas do livro</button>
-    <a class="nav-buy-btn" href="https://a.co/d/0guFeMn5" target="_blank" rel="noopener" data-i18n="nav_buy">Compre agora</a>
+    <a class="nav-buy-btn" href="https://a.co/d/0guFeMn5" target="_blank" rel="noopener" onclick="trackAmazonClick('nav')" data-i18n="nav_buy">Ler na Amazon</a>
   </nav>
 
   <!-- ABA 1: INÍCIO -->
@@ -865,10 +996,10 @@ body::after {
         <img class="cover-img" src="https://i.imgur.com/dgWxjNX.jpeg" alt="Capa do livro Será que Estou Louca?, de João Pedro Fontes">
         <div class="hc-win-content">
           <h2 data-i18n="welcome_h2">Quem narra este livro já morreu.</h2>
-          <p data-i18n="welcome_p">É justamente por isso que consegue contar tudo sem medo. Garanta seu exemplar na Amazon ou ouça a trilha sonora oficial abaixo enquanto navega pelo site.</p>
+          <p data-i18n="welcome_p">Um romance sobre perder a sanidade, duvidar da própria cabeça e encarar o tempo quando o corpo tem pressa. Disponível na Amazon e com trilha sonora própria abaixo.</p>
           <div class="hc-actions">
-            <a class="btn-primary" href="https://a.co/d/0guFeMn5" target="_blank" rel="noopener" data-i18n="buy_btn">Compre agora</a>
-            <button type="button" class="btn-secondary" onclick="scrollToOrFloatPlayer()" data-i18n="listen_cta">Ouça a trilha sonora</button>
+            <a class="btn-primary" href="https://a.co/d/0guFeMn5" target="_blank" rel="noopener" onclick="trackAmazonClick('hero_primary')" data-i18n="buy_btn">Ler na Amazon</a>
+            <button type="button" class="btn-outline-pink" onclick="scrollToOrFloatPlayer()" data-i18n="listen_cta">Ouvir trilha do livro</button>
           </div>
         </div>
       </div>
@@ -1017,7 +1148,7 @@ body::after {
         <p>No fundo da história corre outra pergunta, menos falada mas igual de urgente: o que fazer com o tempo quando o corpo pode acabar antes do previsto. A narradora convive com PFIC, doença hepática rara, e é não binária num mundo que ainda insiste em pedir explicações para as duas coisas.</p>
         <div class="pull-quote">"Será que estou louca?" pergunta o título. O livro inteiro responde: não, você só duvidou de si mesma tempo demais.</div>
         <div class="hc-actions">
-          <a class="btn-primary" href="https://a.co/d/0guFeMn5" target="_blank" rel="noopener">Compre agora</a>
+          <a class="btn-primary" href="https://a.co/d/0guFeMn5" target="_blank" rel="noopener" onclick="trackAmazonClick('synopsis')">Ler na Amazon</a>
           <button type="button" class="btn-secondary" onclick="floatPlayerAndPlay()">Ouvir trilha enquanto lê</button>
         </div>
       </div>
@@ -1037,7 +1168,7 @@ body::after {
             <p>João Pedro Fontes nasceu e mora em Natal. Formado em Comunicação Social, passou anos escrevendo para marcas antes de escrever para si mesmo. "Será que estou louca?" é o primeiro livro.</p>
             <p>É uma pessoa não binária vivendo com PFIC, uma doença hepática rara. Essa convivência com um corpo que pode falhar antes da hora aparece no livro sem pedir licença: é o motivo pelo qual a história é contada por um fantasma, alguém que já sabe como tudo termina e ainda assim insiste em voltar para contar do começo.</p>
             <div class="pull-quote">"Escrevo porque um fantasma não tem mais nada a perder ao dizer a verdade."</div>
-            <a class="btn-primary" href="https://a.co/d/0guFeMn5" target="_blank" rel="noopener">Compre agora</a>
+            <a class="btn-primary" href="https://a.co/d/0guFeMn5" target="_blank" rel="noopener" onclick="trackAmazonClick('author')">Ler na Amazon</a>
           </div>
         </div>
       </div>
@@ -1056,7 +1187,7 @@ body::after {
         <div class="pull-quote">Não é trilha sonora de fundo. É a temperatura emocional de cada capítulo, entregue três minutos antes de você chegar nele.</div>
         <div class="hc-actions">
           <button type="button" class="btn-primary" onclick="floatPlayerAndPlay()">Ouvir trilha sonora</button>
-          <a class="btn-secondary" href="https://a.co/d/0guFeMn5" target="_blank" rel="noopener">Compre agora</a>
+          <a class="btn-secondary" href="https://a.co/d/0guFeMn5" target="_blank" rel="noopener" onclick="trackAmazonClick('why_listen')">Ler na Amazon</a>
         </div>
       </div>
     </section>
@@ -1100,19 +1231,64 @@ body::after {
   <footer style="margin-top:20px; text-align:center; font-size:0.72rem; opacity:0.65;"><p>© 2026 · Será que Estou Louca? · João Pedro Fontes</p></footer>
 </div>
 
+<!-- BARRA FIXA NO RODAPÉ (MOBILE) -->
+<div class="mobile-sticky-cta" id="mobileStickyCta">
+  <div class="mobile-sticky-info">
+    <span class="mobile-sticky-title">Será que Estou Louca?</span>
+    <span class="mobile-sticky-sub">João Pedro Fontes · Amazon</span>
+  </div>
+  <a class="mobile-sticky-btn" href="https://a.co/d/0guFeMn5" target="_blank" rel="noopener" onclick="trackAmazonClick('sticky_mobile')">Ler na Amazon</a>
+</div>
+
 <script src="https://www.youtube.com/iframe_api"></script>
 <script>
+function trackAmazonClick(placement) {
+  if (typeof fbq === "function") {
+    fbq("track", "ViewContent", {
+      content_name: "Será que Estou Louca?",
+      content_category: "Book",
+      placement: placement
+    });
+  }
+}
+
+function trackSoundtrackEngagement(actionName) {
+  if (typeof fbq === "function") {
+    fbq("trackCustom", "SoundtrackInteraction", {
+      action: actionName,
+      track_index: currentIdx + 1
+    });
+  }
+}
+
+function toggleMobileNav() {
+  const nav = document.getElementById("mainNav");
+  const btn = document.getElementById("btnMobileMenu");
+  const isOpen = nav.classList.toggle("open");
+  btn.setAttribute("aria-expanded", String(isOpen));
+}
+
+window.addEventListener("scroll", () => {
+  const sticky = document.getElementById("mobileStickyCta");
+  if (!sticky) return;
+  if (window.innerWidth <= 640 && window.scrollY > 220) {
+    sticky.classList.add("visible");
+  } else {
+    sticky.classList.remove("visible");
+  }
+}, { passive: true });
+
 const TRACKS = [
   { disc:"BONUS", cap:"★", title:"Who's Afraid of Little Old Me?", artist:"Taylor Swift", ytId:"vOZFiX6hDXQ", srtFile:"legendas/01-whos-afraid.srt", desc:"Sobre alguém que foi tratado como ameaça, como instável. A música apenas confirma: você deveria ter medo mesmo." },
   { disc:"A", cap:"I", title:"Out Of Mind", artist:"Tove Lo", ytId:"_65tLeIWtx0", srtFile:"legendas/02-out-of-mind.srt", desc:"Out Of Mind é sobre negar que alguém tomou conta da sua cabeça. Você se convence de que está bem, que o tempo vai curar, que está seguindo em frente. A música é o momento em que essa mentira racha." },
-{ disc:"A", cap:"II", title:"Let's Not Fall In Love", artist:"BIGBANG", ytId:"9jTo6hTZmiQ", srtFile:"legendas/03-lets-not-fall-in-love.srt", desc:"Let's Not Fall In Love é sobre dois que se gostam e sabem que aprofundar vai doer. O pedido é simples: fica essa noite, mas não promete nada. É o aviso que veio antes de tudo." },
+  { disc:"A", cap:"II", title:"Let's Not Fall In Love", artist:"BIGBANG", ytId:"9jTo6hTZmiQ", srtFile:"legendas/03-lets-not-fall-in-love.srt", desc:"Let's Not Fall In Love é sobre dois que se gostam e sabem que aprofundar vai doer. O pedido é simples: fica essa noite, mas não promete nada. É o aviso que veio antes de tudo." },
   { disc:"A", cap:"III", title:"Casanova", artist:"Allie X", ytId:"xThd_r0dqd4", srtFile:"legendas/04-casanova.srt", desc:"Casanova é sobre saber que alguém é perigoso e ficar mesmo assim. Você vê a má reputação, sente o perigo nos lábios e continua." },
   { disc:"A", cap:"IV", title:"Nicotine", artist:"Panic! At The Disco", ytId:"LkBxcmxWKAA", srtFile:"legendas/05-nicotine.srt", desc:"Nicotine é sobre querer parar e não conseguir. Você sabe que é ruim, corta os laços, e ainda precisa." },
   { disc:"A", cap:"V", title:"hey you got drugs?", artist:"Tove Lo", ytId:"NCdB-b53bn0", srtFile:"legendas/06-hey-you-got-drugs.srt", desc:"hey you got drugs? é sobre usar a noite e as substâncias para não sentir. Só mostra como é quando a festa é o único lugar onde você consegue respirar." },
   { disc:"B", cap:"VI", title:"Dói d+", artist:"Jaloo ft. Nave", ytId:"YFmIbWHNp0I", srtFile:"legendas/07-doi-d-mais.srt", desc:"Dói d+ é sobre uma dor que não passa nem quando você tenta se afastar. Só a honestidade de quem ficou no naufrágio sabendo que o mar é a mesma pessoa que afunda." },
   { disc:"B", cap:"VII", title:"Get Outta My Way", artist:"Kylie Minogue", ytId:"BHGaW8lBlSk", srtFile:"legendas/08-get-outta-my-way.srt", desc:"Get Outta My Way é sobre decidir ir embora e já estar indo. Não tem hesitação, não tem última conversa." },
- { disc:"B", cap:"VIII", title:"Circle The Drain", artist:"Katy Perry", ytId:"x2T8ED_dmZU", srtFile:"legendas/09-circle-the-drain.srt", desc:"Circle The Drain é sobre perceber que você virou responsável por alguém que não quer ser salvo." },
-   { disc:"B", cap:"IX", title:"Godless", artist:"BANKS", ytId:"Wr94C8vSAV8", srtFile:"legendas/10-godless.srt", desc:"Godless é sobre idolatrar alguém que não acredita em nada. Quando ela vai embora, sobra o vazio de quem perdeu a própria religião." },
+  { disc:"B", cap:"VIII", title:"Circle The Drain", artist:"Katy Perry", ytId:"x2T8ED_dmZU", srtFile:"legendas/09-circle-the-drain.srt", desc:"Circle The Drain é sobre perceber que você virou responsável por alguém que não quer ser salvo." },
+  { disc:"B", cap:"IX", title:"Godless", artist:"BANKS", ytId:"Wr94C8vSAV8", srtFile:"legendas/10-godless.srt", desc:"Godless é sobre idolatrar alguém que não acredita em nada. Quando ela vai embora, sobra o vazio de quem perdeu a própria religião." },
   { disc:"B", cap:"X", title:"Sangrando", artist:"Gaby Amarantos ft. Potyguara Bardo", ytId:"YqxMZUU098s", srtFile:"legendas/11-sangrando.srt", desc:"Sangrando é sobre olhar para o lado e perceber que a pessoa sumiu sem explicação. A cura não vem depois da dor. Vem durante." },
   { disc:"C", cap:"XI", title:"Espumas ao Vento", artist:"Lisbela e o Prisioneiro", ytId:"39LNUl7vLNM", srtFile:"legendas/12-espumas-ao-vento.srt", desc:"Espumas ao Vento é sobre saber que o amor foi real e não conseguir aceitar que acabou." },
   { disc:"C", cap:"XII", title:"Supercut", artist:"Lorde", ytId:"4bNZK-zgmUc", srtFile:"legendas/13-supercut.srt", desc:"Supercut é sobre a versão editada que você guarda de alguém. A compilação é bonita porque você escolheu o que ficou." },
@@ -1218,7 +1394,6 @@ function syncSubtitles(curTime) {
   }
 }
 
-/* Renderiza Lista de Faixas na Aba 5 */
 function renderTracks(filter = currentFilter) {
   currentFilter = filter;
   const box = document.getElementById("trackListContainer");
@@ -1268,7 +1443,6 @@ function updateTrackUI(idx) {
   loadTrackSubtitles(idx);
 }
 
-/* Inicializa YouTube IFrame API exatamente como na versão funcional */
 function onYouTubeIframeAPIReady() {
   ytPlayer = new YT.Player("yt-player-engine", {
     videoId: TRACKS[0].ytId,
@@ -1290,6 +1464,7 @@ function onYouTubeIframeAPIReady() {
         if (e.data === YT.PlayerState.PLAYING) {
           isPlaying = true;
           document.getElementById("rwState").textContent = "TOCANDO ▶";
+          trackSoundtrackEngagement("play");
         } else if (e.data === YT.PlayerState.PAUSED) {
           isPlaying = false;
           document.getElementById("rwState").textContent = "PAUSADO";
@@ -1306,7 +1481,6 @@ function onYouTubeIframeAPIReady() {
   });
 }
 
-/* Atualiza Barra de Progresso e Sincroniza Legendas a cada 250ms */
 setInterval(() => {
   if (!ytReady || !ytPlayer || typeof ytPlayer.getCurrentTime !== "function") return;
   const cur = ytPlayer.getCurrentTime() || 0;
@@ -1320,7 +1494,6 @@ setInterval(() => {
   syncSubtitles(cur);
 }, 250);
 
-/* Controles do Player */
 function playSpecificTrack(idx) {
   updateTrackUI(idx);
   if (ytReady && ytPlayer) {
@@ -1452,9 +1625,10 @@ function toggleMinimizePlayer() {
 }
 
 function scrollToOrFloatPlayer() {
+  trackSoundtrackEngagement("hero_secondary_cta");
   const sec = document.getElementById("secao-trilha");
   if (sec && document.getElementById("view-inicio").classList.contains("active")) {
-    sec.scrollIntoView({ behavior: "smooth", block: "center" });
+    sec.scrollIntoView({ behavior: "smooth", block: "start" });
   }
   if (ytReady && ytPlayer && !isPlaying) {
     ytPlayer.playVideo();
@@ -1483,6 +1657,12 @@ function showTab(tabId, btn) {
   if (btn) btn.classList.add("active");
   document.querySelectorAll(".tab-view").forEach(v => v.classList.remove("active"));
   document.getElementById("view-" + tabId).classList.add("active");
+
+  if (window.innerWidth <= 640) {
+    document.getElementById("mainNav").classList.remove("open");
+    document.getElementById("btnMobileMenu").setAttribute("aria-expanded", "false");
+  }
+
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
@@ -1512,30 +1692,30 @@ function showTab(tabId, btn) {
 const I18N = {
   pt: {
     title: "Será que<br>Estou Louca?",
-    hero_sub: "Um romance narrado por um fantasma",
+    hero_sub: "Quem narra este livro já morreu.",
     nav_home: "Início",
     nav_synopsis: "Sinopse",
     nav_author: "Sobre o autor",
     nav_why: "Por que ouvir?",
     nav_listen: "Faixas do livro",
-    nav_buy: "Compre agora",
+    nav_buy: "Ler na Amazon",
     welcome_h2: "Quem narra este livro já morreu.",
-    welcome_p: "É justamente por isso que consegue contar tudo sem medo. Garanta seu exemplar na Amazon ou ouça a trilha sonora oficial abaixo enquanto navega pelo site.",
-    buy_btn: "Compre agora",
-    listen_cta: "Ouça a trilha sonora"
+    welcome_p: "Um romance sobre perder a sanidade, duvidar da própria cabeça e encarar o tempo quando o corpo tem pressa. Disponível na Amazon e com trilha sonora própria abaixo.",
+    buy_btn: "Ler na Amazon",
+    listen_cta: "Ouvir trilha do livro"
   },
   en: {
     title: "Am I<br>Going Crazy?",
-    hero_sub: "A novel narrated by a ghost",
+    hero_sub: "The narrator of this book is already dead.",
     nav_home: "Home",
     nav_synopsis: "Synopsis",
     nav_author: "About the author",
     nav_why: "Why listen?",
     nav_listen: "Tracklist",
-    nav_buy: "Buy now",
+    nav_buy: "Read on Amazon",
     welcome_h2: "The narrator of this book is already dead.",
-    welcome_p: "That is precisely why they can tell everything without fear. Get your copy on Amazon or listen to the official soundtrack below as you browse.",
-    buy_btn: "Buy now",
+    welcome_p: "A novel about losing your mind, doubting your own perception, and facing time when your body has no time to waste. Available on Amazon, with an official soundtrack below.",
+    buy_btn: "Read on Amazon",
     listen_cta: "Listen to soundtrack"
   }
 };
